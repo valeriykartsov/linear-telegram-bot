@@ -1,6 +1,8 @@
 .env
 .env.*
 !.env.example
+*.key
+*.pem
 
 node_modules/
 .n8n/
@@ -12,4 +14,14 @@ n8n-inspect.json
 backup/
 
 __pycache__/
+*.pyc
 .venv/
+dist/
+build/
+
+.notes/
+scratch/
+*.tmp
+
+.idea/
+.vscode/
