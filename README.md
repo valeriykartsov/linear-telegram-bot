@@ -46,16 +46,17 @@ make check
 cp -n .env.example .env
 ```
 
-Заполните `.env` и добавьте две переменные, отсутствующие в образце.
+Заполните пустые поля в `.env` и проверьте значения из образца.
+Если у вас уже есть `.env`, добавьте в него `N8N_URL` и `NGROK_URL`, если они отсутствуют.
 
 | Переменная | Значение |
 |---|---|
 | `N8N_HOST` | Имя хоста n8n без схемы, например `localhost` для локального интерфейса. |
-| `N8N_PROTOCOL` | Протокол локального n8n, например `http`. |
+| `N8N_PROTOCOL` | Протокол n8n. В образце указан `https`. Для локального запуска по HTTP укажите `http`. |
+| `N8N_URL` | Адрес n8n для диагностики. В образце указан `http://localhost:5678`. |
 | `WEBHOOK_URL` | Публичный базовый URL для webhook n8n, например `https://example.ngrok.app/`. |
 | `NGROK_AUTHTOKEN` | Токен учётной записи ngrok. |
 | `NGROK_URL` | Публичный HTTPS-адрес туннеля ngrok, соответствующий `WEBHOOK_URL`. |
-| `N8N_URL` | Адрес n8n для диагностики, например `http://localhost:5678`. |
 | `TELEGRAM_BOT_TOKEN` | Токен бота для подключения Telegram в n8n. |
 | `LINEAR_API_KEY` | Ключ Linear для подключения в n8n и проверки API через `healthcheck.py`. |
 
